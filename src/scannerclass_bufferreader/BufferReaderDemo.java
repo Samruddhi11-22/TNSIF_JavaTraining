@@ -1,4 +1,4 @@
-package scannerclass_buffercode;
+package scannerclass_bufferreader;
 
 import java.io.BufferedReader;
 import java.io.FileReader;

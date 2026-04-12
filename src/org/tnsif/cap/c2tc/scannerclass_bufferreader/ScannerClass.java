@@ -1,4 +1,4 @@
-package scannerclass_bufferreader;
+package org.tnsif.cap.c2tc.scannerclass_bufferreader;
 
 import java.util.Scanner;
 //Import the Scanner class
